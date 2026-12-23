@@ -1,25 +1,28 @@
-✔ seven decisions match sample disposition (4.147644ms)
-✔ amount mismatch still catches receipt reuse (0.48014ms)
-✔ card purchase blocks reimbursement (0.819325ms)
-✔ FX uses approved SGD evidence and triggers approval limit (0.518598ms)
-✔ missing date and approval: receipt not required under threshold (0.302049ms)
-✔ receipt boundary exactly 20 vs 20.01 (0.204161ms)
-✔ approval tiers exact limits (0.211982ms)
-✔ 60 day boundary and invalid date (0.236279ms)
-✔ refund alias mismatch blocks even with approval (0.605431ms)
-✔ sibling balance can never silently offset refund (0.503866ms)
-✔ duplicate refund key held (1.225653ms)
-✔ cannot stage before finance approval (0.442242ms)
-✔ separate checker and repeated requests idempotent (0.479098ms)
-✔ stale approval cannot be staged or released (0.346466ms)
-✔ resolve case, preserve evidence and reject duplicates (2.171181ms)
-✔ invalid or zero amount fail closed (0.232763ms)
-✔ bundled UI executes all action handlers on a lightweight DOM harness (not browser rendering) (63.781914ms)
-ℹ tests 17
+✔ seven decisions match sample disposition (4.028334ms)
+✔ amount mismatch still catches receipt reuse (0.189584ms)
+✔ card purchase blocks reimbursement (0.115417ms)
+✔ FX uses approved SGD evidence and triggers approval limit (0.131833ms)
+✔ missing date and approval: receipt not required under threshold (0.10325ms)
+✔ receipt boundary exactly 20 vs 20.01 (0.187667ms)
+✔ approval tiers exact limits (0.185333ms)
+✔ 60 day boundary and invalid date (0.125167ms)
+✔ refund alias mismatch blocks even with approval (0.254458ms)
+✔ sibling balance can never silently offset refund (0.220125ms)
+✔ duplicate refund key held (0.125583ms)
+✔ cannot stage before finance approval (0.258708ms)
+✔ separate checker and repeated requests idempotent (0.198334ms)
+✔ stale approval cannot be staged or released (0.140083ms)
+✔ resolve case, preserve evidence and reject duplicates (0.301542ms)
+✔ invalid or zero amount fail closed (0.098291ms)
+✔ original request survives verification and registered payee is bound at release (0.154208ms)
+✔ partial results reconcile once by reference with no repeat payment (0.4745ms)
+✔ receipt review blocks a mismatch, detects missing fields and invalidates old approval (0.851375ms)
+✔ offline queue, approvals, batch and reset survive reload (38.066042ms)
+ℹ tests 20
 ℹ suites 0
-ℹ pass 17
+ℹ pass 20
 ℹ fail 0
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 238.072883
+ℹ duration_ms 220.152375
